@@ -1,7 +1,7 @@
 const map = L.map("map").setView([20, 0], 2);
 
 function getColor(count) {
-    if (count >= 3) return "rgb(76, 101, 51)";   // el más oscuro
+    if (count >= 3) return "rgb(101, 125, 77)";   // el más oscuro
     if (count >= 2) return "rgb(117, 144, 91)";
     if (count >= 1) return "rgb(185, 210, 161)";   // el más claro
     return "rgb(220, 220, 220)";                   // no leído (tu gris)
