@@ -13,7 +13,8 @@
         "authorGender": "female",
         "country": "United States",
         "countryCode": "USA",
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Teoría de la Gravedad",
@@ -93,7 +94,8 @@
         "authorGender": "female",
         "country": "Canada",
         "countryCode": "CAN",
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Heated Rivalry",
@@ -109,7 +111,8 @@
         "authorGender": "female",
         "country": "Canada",
         "countryCode": "CAN",
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Persuasión",
@@ -845,7 +848,8 @@
         "authorGender": "female",
         "country": "Colombia",
         "countryCode": "COL",
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Dos Aguas",
@@ -1037,7 +1041,8 @@
         "authorGender": "female",
         "country": "Spain",
         "countryCode": "ESP",
-        "ISBN": null
+        "ISBN": null,
+        "hidden":true
     },
     {
         "title": "La quinta Víctima",
@@ -1117,7 +1122,8 @@
         "authorGender": "female",
         "country": "Spain",
         "countryCode": "ESP",
-        "ISBN": null
+        "ISBN": null,
+        "hidden":true
     },
     {
         "title": "Zorras",
@@ -1133,7 +1139,8 @@
         "authorGender": "female",
         "country": "Spain",
         "countryCode": "ESP",
-        "ISBN": null
+        "ISBN": null,
+        "hidden":true
     },
     {
         "title": "40 Poemas",
@@ -1277,7 +1284,8 @@
         "authorGender": null,
         "country": null,
         "countryCode": null,
-        "ISBN": null
+        "ISBN": null,
+        "hidden":true
     },
     {
         "title": "Sentido y Sensibilidad",
@@ -1373,7 +1381,8 @@
         "authorGender": null,
         "country": null,
         "countryCode": null,
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Una habitación propia",
@@ -1872,22 +1881,6 @@
         "ISBN": null
     },
     {
-        "title": "Calendar girl",
-        "author": "Audrey Carlan",
-        "year": 2015,
-        "genre": "Romance",
-        "fiction": true,
-        "form": "E-book",
-        "publisher": null,
-        "pages": 368,
-        "languageRead": "Spanish",
-        "yearRead": 2019,
-        "authorGender": "female",
-        "country": "United States",
-        "countryCode": "USA",
-        "ISBN": null
-    },
-    {
         "title": "El principito",
         "author": "Antoine de Saint-Exupéry",
         "year": 1943,
@@ -2205,7 +2198,8 @@
         "authorGender": "female",
         "country": "United Kingdom",
         "countryCode": "GBR",
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Crepúsculo",
@@ -2365,7 +2359,8 @@
         "authorGender": "female",
         "country": "United Kingdom",
         "countryCode": "GBR",
-        "ISBN": null
+        "ISBN": null,
+        "hidden":true
     },
     {
         "title": "Los años de peregrinación del chico sin color",
@@ -2477,7 +2472,8 @@
         "authorGender": "female",
         "country": "United Kingdom",
         "countryCode": "GBR",
-        "ISBN": null
+        "ISBN": null,
+        "hidden": true
     },
     {
         "title": "Eclipse",

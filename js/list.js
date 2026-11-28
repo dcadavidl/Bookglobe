@@ -1,7 +1,8 @@
 async function showList() {
     const books = await getBooks();
+    const visibleBooks = books.filter(book => !book.hidden);
     const list = document.getElementById("book-list");
-    books.forEach(book => {
+    visibleBooks.forEach(book => {
         const card = document.createElement("article");
         card.className = "book-card";
         card.innerHTML = `
