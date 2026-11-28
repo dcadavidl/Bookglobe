@@ -1,0 +1,40 @@
+.page-title { 
+    color:rgb(77, 100, 35);
+    background-color:rgb(255, 255, 255);
+    font-family: 'Lekton-bold', monospace;
+    padding: 10px;
+    margin:100px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.main-nav .active {
+    font-weight: bold;
+}
+
+.intro {
+    color:rgb(164, 62, 62);
+    padding: 20px;
+    margin:100px;
+}
+
+.book-card {
+    background-color: rgb(239, 237, 193);
+    font-family: 'Lekton', monospace;
+    color:rgb(99, 136, 82);
+    padding:40px;
+    border-radius: 15px;
+}
+
+#book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    margin: 80px;
+    gap: 50px;
+}
+
+#map {
+    height: 700px;
+    background-color: rgb(240, 240, 240);
+}
+
